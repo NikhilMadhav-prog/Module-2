@@ -25,3 +25,5 @@ Binary representation of 16 is: 0b10000
 ```
 
 ## Result
+
+Thus, the Python program to convert the decimal number 16 into its binary representation using the built-in bin() function was executed successfully.
